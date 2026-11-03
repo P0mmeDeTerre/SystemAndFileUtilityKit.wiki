@@ -2,7 +2,7 @@
 
 ## Project Settings
 
-Go to **Edit > Project Settings > Plugins > File Tool Manager**.
+Go to **Edit > Project Settings > Plugins > System & File Utility Kit**.
 
 ![Project Settings panel](images/project-settings.png)
 

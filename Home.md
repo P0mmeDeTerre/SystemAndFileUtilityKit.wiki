@@ -1,6 +1,6 @@
-# FileToolManager Wiki
+# System & File Utility Kit
 
-**FileToolManager** is an Unreal Engine plugin that gives Blueprint access to the file
+**System & File Utility Kit** is an Unreal Engine plugin that gives Blueprint access to the file
 system, OS dialogs, hardware information and more, through one Blueprint Function Library. Every node that
 touches a path is checked by a configurable [safe-path guard](Safe-Paths-and-Security).
 
